@@ -1,0 +1,2058 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Shanghai vs New York — Guida Comparativa 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #000000;
+      --muted: #737373;
+      --hairline: #e5e5e5;
+      --coral: #fe432a;
+      --coral-pink: #ffaac7;
+      --cobalt: #001bb8;
+      --cobalt-soft: #93c5fd;
+      --pine: #143326;
+      --emerald: #00802b;
+      --mint: #22c55e;
+      --cream: #f3efe6;
+      --surface: #f3f3f4;
+      --charcoal: #0a0a0a;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-pill: 9999px;
+      --shadow-pill: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================
+       MOBILE-FIRST TOP NAV (Shopify Design Style)
+       ========================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.03em;
+      flex-shrink: 0;
+    }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--ink);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .brand span.sub { color: var(--muted); font-weight: 500; }
+
+    .header-cta-pair {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+    .marquee-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-pill);
+      padding: 5px 6px 5px 12px;
+      max-width: 195px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .marquee-track {
+      display: flex;
+      gap: 18px;
+      white-space: nowrap;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      animation: marquee 12s linear infinite;
+    }
+    .marquee-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #fe432a, #a855f7, #3b82f6);
+    }
+    .circle-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline);
+      background: #fff;
+      color: var(--ink);
+      box-shadow: var(--shadow-pill);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+    .circle-btn:hover { background: var(--ink); color: #fff; transform: scale(1.06); }
+    .circle-btn.dark { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    /* Quick Anchor Bar for Mobile Thumb Navigation */
+    .quick-nav {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 16px;
+      scrollbar-width: none;
+      border-bottom: 1px solid var(--hairline);
+      background: #fff;
+    }
+    .quick-nav::-webkit-scrollbar { display: none; }
+    .quick-nav a {
+      flex-shrink: 0;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--surface);
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      transition: all 0.2s ease;
+    }
+    .quick-nav a:hover, .quick-nav a.accent {
+      background: var(--ink);
+      color: #fff;
+    }
+    .quick-nav a.coral {
+      background: var(--coral);
+      color: #fff;
+    }
+
+    /* =========================================
+       HERO SECTION (Giant Tight Display)
+       ========================================= */
+    .hero {
+      padding: 48px 18px 0;
+      text-align: center;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(3rem, 14vw, 6.8rem);
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      line-height: 0.93;
+      margin-bottom: 18px;
+      animation: riseIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .hero h1 .coral-word { color: var(--coral); }
+    .hero-sub {
+      font-size: clamp(15px, 4vw, 19px);
+      color: #3f3f46;
+      max-width: 560px;
+      margin: 0 auto 28px;
+      font-weight: 400;
+      animation: riseIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+    }
+
+    .cta-pair {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 42px;
+      animation: riseIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+    }
+    .pill-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+      border: 1px solid var(--ink);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .pill-cta:hover { transform: translateY(-1px); opacity: 0.9; }
+    .pill-cta.outline {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--hairline);
+    }
+
+    /* LIVE / FROM ARTIFACT Hairline Bar */
+    .live-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      color: var(--muted);
+    }
+    .live-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.18);
+      animation: pulseDot 2s infinite;
+    }
+    .live-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .mini-capsule {
+      width: 22px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--coral) 50%, var(--ink) 50%);
+      display: inline-block;
+    }
+
+    /* =========================================
+       BENTO SHOWCASE GRID (Shopify Masonry)
+       ========================================= */
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 16px;
+    }
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .bento-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      padding: 18px;
+      min-height: 175px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease;
+    }
+    .bento-card:active { transform: scale(0.985); }
+    .bento-card.span-2 { grid-column: span 2; min-height: 220px; }
+
+    .bg-coral { background: var(--coral); color: #fff; }
+    .bg-cobalt { background: var(--cobalt); color: #fff; }
+    .bg-pine { background: var(--pine); color: #fff; }
+    .bg-cream { background: var(--cream); color: var(--ink); border: 1px solid rgba(0,0,0,0.06); }
+    .bg-surface { background: var(--surface); color: var(--ink); }
+    .bg-charcoal { background: var(--charcoal); color: #fff; }
+
+    .bento-photo {
+      padding: 0;
+      min-height: 230px;
+    }
+    .bento-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .bento-photo-cap {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      color: var(--ink);
+      padding: 8px 12px;
+      border-radius: 12px;
+    }
+    .watermark {
+      position: absolute;
+      right: -8px;
+      bottom: -14px;
+      font-size: 86px;
+      font-weight: 800;
+      letter-spacing: -0.06em;
+      line-height: 0.85;
+      pointer-events: none;
+      opacity: 0.3;
+    }
+    .bg-coral .watermark { color: var(--coral-pink); opacity: 0.5; }
+    .sticker-dot {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #a3e635;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    }
+    .bento-num {
+      font-size: clamp(1.9rem, 7vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      position: relative;
+      z-index: 2;
+    }
+    .bento-desc {
+      font-size: 13px;
+      line-height: 1.35;
+      opacity: 0.9;
+      position: relative;
+      z-index: 2;
+      margin-top: 8px;
+    }
+
+    /* =========================================
+       SIGNATURE SVG DIAL MANIFESTO SECTION
+       ========================================= */
+    .dial-section {
+      padding: 46px 16px 54px;
+      max-width: 1120px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .dial-wrapper {
+      position: relative;
+      width: min(340px, 88vw);
+      height: min(220px, 56vw);
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .dial-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .dial-number {
+      font-size: clamp(3.4rem, 15vw, 5.4rem);
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      line-height: 0.9;
+      color: var(--ink);
+      position: relative;
+      z-index: 2;
+      padding-bottom: 8px;
+    }
+    .dial-number span { color: var(--coral); }
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      text-align: left;
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+    }
+    .manifesto-grid h2 {
+      font-size: clamp(1.85rem, 7vw, 2.7rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.06;
+    }
+    .manifesto-grid p {
+      color: #404040;
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    /* =========================================
+       SECTION HEADERS (Editorial)
+       ========================================= */
+    .sec {
+      padding: 52px 16px;
+      max-width: 1120px;
+      margin: 0 auto;
+      border-top: 1px solid var(--hairline);
+    }
+    .sec-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      color: var(--muted);
+    }
+    .sec-title {
+      font-size: clamp(2.1rem, 8.5vw, 3.8rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 0.98;
+      margin-bottom: 12px;
+    }
+    .sec-desc {
+      color: #52525b;
+      font-size: 15px;
+      max-width: 600px;
+      margin-bottom: 24px;
+    }
+
+    /* =========================================
+       DATE SELECTOR & FLIGHTS (Mobile Swipe)
+       ========================================= */
+    .date-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .date-strip::-webkit-scrollbar { display: none; }
+    .date-chip {
+      flex: 0 0 78%;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1.5px solid transparent;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .date-chip.active {
+      background: #fff;
+      border-color: var(--coral);
+      box-shadow: 0 8px 24px rgba(254, 67, 42, 0.12);
+    }
+    .date-chip .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .tag-ok { background: #dcfce7; color: #166534; }
+    .tag-warn { background: #fef3c7; color: #92400e; }
+    .tag-bad { background: #fee2e2; color: #991b1b; }
+    .date-chip h3 { font-size: 18px; letter-spacing: -0.02em; margin-bottom: 4px; }
+    .date-chip p { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+
+    .flight-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .flight-card {
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      background: #fff;
+    }
+    .flight-card.sh { border-top: 4px solid var(--coral); }
+    .flight-card.ny { border-top: 4px solid var(--cobalt); }
+    .fc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .fc-price {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .fc-price strong {
+      display: block;
+      font-size: 24px;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .fc-price small { font-size: 11px; color: var(--muted); }
+    .leg-box {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .leg-box .route { font-weight: 700; font-size: 14px; margin: 4px 0; }
+    .leg-box .sub { font-size: 12px; color: var(--muted); }
+    .note-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    .note-good { background: #ecfdf5; color: #065f46; }
+    .note-warn { background: #fffbeb; color: #92400e; }
+    .note-bad { background: #fef2f2; color: #991b1b; }
+
+    /* =========================================
+       HOTEL SHOWDOWN (Tap to Zoom)
+       ========================================= */
+    .hotel-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .hotel-card {
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--hairline);
+    }
+    .hotel-photos {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      margin: 14px 0;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .hotel-photos::-webkit-scrollbar { display: none; }
+    .hotel-shot {
+      flex: 0 0 82%;
+      scroll-snap-align: start;
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      aspect-ratio: 16 / 10;
+      cursor: zoom-in;
+    }
+    .hotel-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hotel-shot span {
+      position: absolute;
+      left: 8px;
+      bottom: 8px;
+      background: rgba(0, 0, 0, 0.78);
+      color: #fff;
+      padding: 4px 9px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* =========================================
+       ITINERARY — SHOPIFY BOLD-COLOR CARDS
+       + SWIPEABLE MULTI-PHOTO GALLERIES
+       ========================================= */
+    .city-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 5px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 22px;
+      border: 1px solid var(--hairline);
+    }
+    .city-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 13.5px;
+      cursor: pointer;
+      color: var(--muted);
+      transition: all 0.25s ease;
+    }
+    .city-btn.active-sh { background: var(--coral); color: #fff; }
+    .city-btn.active-ny { background: var(--cobalt); color: #fff; }
+
+    .itin-view { display: none; }
+    .itin-view.active { display: block; animation: fadeIn 0.35s ease; }
+
+    .day-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .ed-day {
+      position: relative;
+      border-radius: 24px;
+      padding: 20px;
+      overflow: hidden;
+    }
+    .ed-day .bg-num {
+      position: absolute;
+      top: -12px;
+      right: 10px;
+      font-size: 112px;
+      font-weight: 800;
+      letter-spacing: -0.06em;
+      line-height: 1;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+    .ed-day.theme-coral { background: var(--coral); color: #fff; }
+    .ed-day.theme-coral .bg-num { color: var(--coral-pink); opacity: 0.45; }
+    .ed-day.theme-pine { background: var(--pine); color: #fff; }
+    .ed-day.theme-cream { background: var(--cream); color: var(--ink); border: 1px solid rgba(0,0,0,0.06); }
+    .ed-day.theme-cobalt { background: var(--cobalt); color: #fff; }
+    .ed-day.theme-charcoal { background: var(--charcoal); color: #fff; }
+    .ed-day.theme-surface { background: var(--surface); color: var(--ink); }
+
+    .ed-day-head {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 14px;
+    }
+    .ed-day-head h3 {
+      font-size: clamp(1.35rem, 5.5vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-top: 6px;
+    }
+
+    /* Swipeable Photo Gallery inside each Itinerary Day */
+    .photo-reel {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 6px 2px 12px;
+      margin: 0 -4px 12px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .photo-reel::-webkit-scrollbar { display: none; }
+    .reel-item {
+      flex: 0 0 82%;
+      scroll-snap-align: center;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: rgba(0, 0, 0, 0.15);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+      cursor: zoom-in;
+      transition: transform 0.3s ease;
+    }
+    .reel-item:nth-child(odd) { transform: rotate(-1.1deg); }
+    .reel-item:nth-child(even) { transform: rotate(1.1deg); }
+    .reel-item:active { transform: rotate(0deg) scale(0.98); }
+    .reel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .reel-cap {
+      position: absolute;
+      left: 8px;
+      bottom: 8px;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .swipe-hint {
+      position: relative;
+      z-index: 2;
+      font-family: var(--mono);
+      font-size: 10px;
+      opacity: 0.75;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .ed-day-text {
+      position: relative;
+      z-index: 2;
+      font-size: 14px;
+      line-height: 1.5;
+      opacity: 0.93;
+      margin-bottom: 14px;
+    }
+    .cost-pills {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .cost-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(6px);
+    }
+    .theme-cream .cost-pill, .theme-surface .cost-pill {
+      background: rgba(0, 0, 0, 0.07);
+    }
+
+    .ed-day-foot {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .theme-cream .ed-day-foot, .theme-surface .ed-day-foot {
+      border-top-color: rgba(0, 0, 0, 0.1);
+    }
+
+    /* =========================================
+       STAGGERED GIANT CITY INDEX ("Remote by design.")
+       ========================================= */
+    .editorial-index {
+      padding: 54px 16px;
+      max-width: 1120px;
+      margin: 0 auto;
+      border-top: 1px solid var(--hairline);
+    }
+    .giant-coral {
+      font-size: clamp(2.8rem, 13vw, 6.2rem);
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      line-height: 0.92;
+      color: var(--coral);
+      margin-bottom: 26px;
+    }
+    .city-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .city-word {
+      font-size: clamp(2.4rem, 11vw, 5.2rem);
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      line-height: 0.95;
+    }
+    .inline-thumb {
+      width: clamp(64px, 18vw, 120px);
+      height: clamp(40px, 11vw, 72px);
+      border-radius: 12px;
+      overflow: hidden;
+      display: inline-block;
+      vertical-align: middle;
+      cursor: zoom-in;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+    .inline-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .city-meta {
+      font-family: var(--mono);
+      font-size: 10px;
+      line-height: 1.3;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    /* Pro & Contro + Practical Cards */
+    .procon-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .pc-card {
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--hairline);
+      background: #fff;
+    }
+    .pc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 14px;
+    }
+    .pc-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: #27272a;
+    }
+    .dot-ico {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+    .dot-pro { background: #dcfce7; color: #15803d; }
+    .dot-con { background: #fee2e2; color: #b91c1c; }
+
+    .factors-reel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .factor-tile {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 15px;
+    }
+    .factor-tile h4 { font-size: 14px; margin: 6px 0 4px; letter-spacing: -0.02em; }
+    .factor-tile p { font-size: 12px; color: #52525b; line-height: 1.4; }
+
+    /* =========================================
+       MOBILE-FIRST BUDGET CALCULATOR
+       ========================================= */
+    .budget-toggles {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .seg {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--hairline);
+    }
+    .seg button {
+      border: none;
+      background: transparent;
+      padding: 10px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .seg button.active { background: var(--ink); color: #fff; }
+
+    .budget-rows {
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #fff;
+    }
+    .b-row {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .b-row:last-child { border-bottom: none; }
+    .b-row-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .b-row-name { font-weight: 700; font-size: 14px; }
+    .b-row-sub { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .b-row-vals {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .val-pill {
+      padding: 7px 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      font-variant-numeric: tabular-nums;
+    }
+    .val-sh { background: #fff1ef; color: #c81e0a; }
+    .val-ny { background: #eff6ff; color: var(--cobalt); }
+
+    .bars-card {
+      margin-top: 16px;
+      background: var(--charcoal);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+    .bar-item { margin-bottom: 16px; }
+    .bar-item:last-child { margin-bottom: 0; }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .bar-bg {
+      height: 14px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fg {
+      height: 100%;
+      border-radius: 999px;
+      width: 0;
+      transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bar-fg.sh { background: var(--coral); }
+    .bar-fg.ny { background: #3b82f6; }
+
+    .verdict-box {
+      margin-top: 20px;
+      background: var(--coral);
+      color: #fff;
+      border-radius: 24px;
+      padding: 26px 20px;
+    }
+    .verdict-box h3 {
+      font-size: clamp(1.7rem, 7vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+      margin: 10px 0 12px;
+    }
+    .verdict-box p { font-size: 14.5px; opacity: 0.94; margin-bottom: 18px; }
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .bonus-item {
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 13.5px;
+    }
+
+    /* =========================================
+       MINIMAL SHOPIFY FOOTER
+       ========================================= */
+    .footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 16px 90px;
+      border-top: 1px solid var(--hairline);
+    }
+    .footer-meta {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .footer h2 {
+      font-size: clamp(1.7rem, 7vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      margin-bottom: 20px;
+    }
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--hairline);
+      background: #fff;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-pill);
+    }
+    .footer-pill span.muted { color: var(--muted); font-weight: 500; }
+
+    /* =========================================
+       FLOATING SCROLL-REACTIVE 3D CAPSULE
+       ========================================= */
+    .floating-capsule {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 80;
+      width: 44px;
+      height: 24px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--coral) 50%, var(--ink) 50%);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 2px 4px rgba(255, 255, 255, 0.35);
+      pointer-events: none;
+      transition: background 0.4s ease;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(0, 0, 0, 0.92);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      gap: 12px;
+    }
+    .lightbox.open { display: flex; animation: fadeIn 0.2s ease; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 80vh;
+      border-radius: 14px;
+      object-fit: contain;
+    }
+    .lightbox-cap {
+      color: #fff;
+      font-family: var(--mono);
+      font-size: 11px;
+      text-align: center;
+      opacity: 0.85;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+      50% { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0); }
+    }
+
+    /* =========================================
+       TABLET & DESKTOP ENHANCEMENTS
+       ========================================= */
+    @media (min-width: 768px) {
+      .topbar { padding: 18px 32px; }
+      .marquee-pill { max-width: 280px; }
+      .quick-nav { justify-content: center; padding: 12px 32px; }
+      .bento-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .bento-card.span-2 { grid-column: span 1; }
+      .manifesto-grid { grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+      .date-strip { display: grid; grid-template-columns: repeat(3, 1fr); overflow: visible; }
+      .flight-stack, .hotel-stack, .procon-stack { grid-template-columns: 1fr 1fr; gap: 20px; }
+      .factors-reel { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .reel-item { flex: 0 0 42%; }
+      .bonus-grid { grid-template-columns: repeat(3, 1fr); }
+      .budget-toggles { flex-direction: row; justify-content: space-between; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Shopify-Style Top Bar -->
+  <header class="topbar">
+    <a href="#" class="brand">
+      <span class="brand-mark">✈</span>
+      viaggio <span class="sub">2027</span>
+    </a>
+    <div class="header-cta-pair">
+      <a href="#budget" class="marquee-pill" aria-label="Vai al budget">
+        <div style="overflow:hidden; flex:1;">
+          <div class="marquee-track">
+            <span>10–16 OTT · SHANGHAI VS NEW YORK · VCE</span>
+            <span>10–16 OTT · SHANGHAI VS NEW YORK · VCE</span>
+          </div>
+        </div>
+        <span class="marquee-thumb"></span>
+      </a>
+      <a href="#budget" class="circle-btn" aria-label="Apri riepilogo costi">↗</a>
+    </div>
+  </header>
+
+  <!-- Mobile Thumb Quick Nav -->
+  <nav class="quick-nav" aria-label="Sezioni">
+    <a href="#date-voli">✈️ Date &amp; Voli</a>
+    <a href="#hotel">🏨 Hotel Reali</a>
+    <a href="#itinerari" class="coral">🗺️ Itinerari &amp; Foto</a>
+    <a href="#pro-contro">⚖️ Pro &amp; Contro</a>
+    <a href="#budget" class="accent">💰 Budget</a>
+  </nav>
+
+  <!-- Giant Centered Editorial Hero -->
+  <section class="hero">
+    <h1><span class="coral-word">Shanghai</span> o<br />New York?</h1>
+    <p class="hero-sub">
+      Confronto reale per due persone da Venezia (VCE): voli, hotel verificati, 46 kg di bagaglio, itinerari fotografici giorno per giorno e budget trasparente.
+    </p>
+    <div class="cta-pair">
+      <a href="#itinerari" class="pill-cta">Esplora gli itinerari</a>
+      <a href="#itinerari" class="circle-btn dark" aria-label="Scorri giù">↓</a>
+    </div>
+
+    <div class="live-bar mono">
+      <span class="live-left"><span class="live-dot"></span> LIVE · 10–16 OTT 2027</span>
+      <span class="live-right">DA VENEZIA <span class="mini-capsule"></span></span>
+    </div>
+  </section>
+
+  <!-- Asymmetric Bento Showcase Grid -->
+  <div class="wrap reveal">
+    <div class="bento-grid">
+      <div class="bento-card bg-coral span-2">
+        <span class="mono" style="opacity:0.85;">RISPARMIO STIMATO IN 2</span>
+        <div>
+          <div class="bento-num">~1.750 €</div>
+          <p class="bento-desc">Scegliendo Shanghai risparmiate oltre il 40% rispetto a New York — dormendo in un 4★ boutique invece di un 2★ spartano.</p>
+        </div>
+        <div class="watermark">-42%</div>
+      </div>
+
+      <div class="bento-card bento-photo span-2" onclick="openLightbox('images/shanghai-bund.jpg', 'The Bund & Pudong Skyline — Shanghai al tramonto')">
+        <img src="images/shanghai-bund.jpg" alt="Shanghai Bund" />
+        <div class="bento-photo-cap mono">
+          <span>THE BUND · SHANGHAI</span>
+          <span>4★ ~550 €</span>
+        </div>
+      </div>
+
+      <div class="bento-card bg-cream">
+        <span class="sticker-dot"></span>
+        <span class="mono" style="color:var(--muted);">BAGAGLI AUSTRIAN</span>
+        <div>
+          <div class="bento-num">46 kg</div>
+          <p class="bento-desc">2×23 kg + 2 trolley <strong>inclusi</strong> su Shanghai. Su NYC +140 € per 1 sola valigia.</p>
+        </div>
+      </div>
+
+      <div class="bento-card bg-cobalt">
+        <span class="mono" style="color:var(--cobalt-soft);">NEW YORK · 6 NOTTI</span>
+        <div>
+          <div class="bento-num">~4.152 €</div>
+          <p class="bento-desc">Stima totale in 2 con hotel 2★/3★, 1 valigia e +20% mance obbligatorie.</p>
+        </div>
+      </div>
+
+      <div class="bento-card bg-charcoal">
+        <span class="mono" style="color:#a1a1aa;">FINESTRA TOP</span>
+        <div>
+          <div class="bento-num" style="color:var(--coral);">10–16 Ott</div>
+          <p class="bento-desc">Clima 20–23°C, Golden Week finita, rientro sabato alle 18:30!</p>
+        </div>
+      </div>
+
+      <div class="bento-card bg-pine">
+        <span class="mono" style="color:#86efac;">BUROCRAZIA &amp; MANCE</span>
+        <div>
+          <div class="bento-num">0 € / 0%</div>
+          <p class="bento-desc">Esenzione visto Cina (30 gg) e zero mance nei ristoranti di Shanghai.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signature Shopify-Style Giant SVG Dial Manifesto -->
+  <section class="dial-section reveal">
+    <div class="dial-wrapper">
+      <svg class="dial-svg" viewBox="0 0 340 210" fill="none" aria-hidden="true">
+        <!-- Outer Coral Semi-Arc -->
+        <path d="M 22 195 A 148 148 0 0 1 318 195" stroke="#FE432A" stroke-width="1.8" stroke-linecap="round" />
+        <!-- Inner Radial Tick Marks -->
+        <g stroke="#E5E5E5" stroke-width="1.4" id="dial-ticks"></g>
+        <!-- Scroll-Driven Sweeping Hand -->
+        <g id="dial-hand" style="transform-origin: 170px 195px; transform: rotate(-28deg); transition: transform 0.12s linear;">
+          <line x1="170" y1="195" x2="170" y2="38" stroke="#FE432A" stroke-width="2" />
+          <circle cx="170" cy="195" r="5" fill="#FE432A" />
+        </g>
+      </svg>
+      <div class="dial-number">1.750<span>€</span></div>
+    </div>
+
+    <div class="manifesto-grid">
+      <h2>Viaggiare meglio, spendendo quasi la metà.</h2>
+      <div>
+        <p>
+          Con lo stesso periodo di ferie, Shanghai vi regala hotel 4 stelle sul Bund, zero ansia bagagli, cene incredibili senza mance e un contrasto unico tra grattacieli futuristici e giardini millenari.
+        </p>
+        <div class="cta-pair" style="margin-bottom:0;">
+          <a href="#budget" class="pill-cta">Vedi il riepilogo costi</a>
+          <a href="#budget" class="circle-btn dark">→</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 1: Date Windows & Flights -->
+  <section id="date-voli" class="sec reveal">
+    <div class="sec-top mono">
+      <span>01 · DATE &amp; VOLI DA VENEZIA</span>
+      <span>SCORRI LE 3 OPZIONI →</span>
+    </div>
+    <h2 class="sec-title">Quale settimana<br />conviene?</h2>
+    <p class="sec-desc">Tocca una delle 3 finestre per confrontare gli orari reali dai vostri screenshot, gli scali e il dettaglio fondamentale sulle notti di hotel.</p>
+
+    <div class="date-strip" role="tablist">
+      <button class="date-chip active" data-window="oct10" role="tab">
+        <span class="tag tag-ok">⭐ SCELTA TOP</span>
+        <h3>10 – 16 Ottobre</h3>
+        <p>Clima ideale (20–23°C), Golden Week finita, scali brevi Vienna e rientro sabato sera.</p>
+      </button>
+      <button class="date-chip" data-window="sep26" role="tab">
+        <span class="tag tag-warn">⚠️ GOLDEN WEEK 1 OTT</span>
+        <h3>26 Set – 2 Ott</h3>
+        <p>Volo Shanghai 598 €, ma 1° ottobre festa nazionale. Su NYC scali 3–4h a Lisbona (TAP).</p>
+      </button>
+      <button class="date-chip" data-window="sep12" role="tab">
+        <span class="tag tag-bad">⛔ SCALO 17H VIENNA</span>
+        <h3>12 – 18 Settembre</h3>
+        <p>Ritorno da Shanghai con 17h15 a Vienna + caldo umido. Su NYC rientro da Newark.</p>
+      </button>
+    </div>
+
+    <div class="flight-stack" id="flight-comparison"></div>
+  </section>
+
+  <!-- Step 2: Real Hotel Showdown -->
+  <section id="hotel" class="sec reveal">
+    <div class="sec-top mono">
+      <span>02 · PROVE REALI DAGLI HOTEL</span>
+      <span>TOCCA LE FOTO PER LO ZOOM</span>
+    </div>
+    <h2 class="sec-title">4★ Boutique vs<br />2★ Essenziale.</h2>
+    <p class="sec-desc">Con il volo notturno per Shanghai pagate <strong>5 notti</strong> (11–16 ott). Su New York invece servono <strong>6 notti</strong> (10–16 ott): i prezzi di Booking erano per 5 notti!</p>
+
+    <div class="hotel-stack">
+      <div class="hotel-card" style="border-top:4px solid var(--coral);">
+        <div class="fc-head">
+          <div>
+            <span class="mono" style="color:var(--coral);">🇨🇳 SHANGHAI · 5 NOTTI IN 2</span>
+            <h3 style="font-size:20px; margin-top:4px;">SSAW Boutique &amp; Elong 4★</h3>
+          </div>
+          <div class="fc-price">
+            <strong style="color:var(--coral);">~550 €</strong>
+            <small>110 €/notte in 2</small>
+          </div>
+        </div>
+        <div class="hotel-photos">
+          <div class="hotel-shot" onclick="openLightbox('images/hotel-shanghai-ssaw.jpg', 'SSAW Boutique Hotel Shanghai Bund 4★ — Voto 8.6')">
+            <img src="images/hotel-shanghai-ssaw.jpg" alt="SSAW Boutique Hotel Shanghai" />
+            <span>SSAW Boutique 4★ · Terrazza</span>
+          </div>
+          <div class="hotel-shot" onclick="openLightbox('images/hotel-shanghai-elong.jpg', 'Shanghai Elong Hotel by the Bund & Nanjing Road 4★')">
+            <img src="images/hotel-shanghai-elong.jpg" alt="Shanghai Elong Hotel" />
+            <span>Elong Hotel 4★ · Nanjing Rd</span>
+          </div>
+        </div>
+        <div class="note-box note-good">
+          <strong>Incluso con 550 €:</strong> camere ampie, terrazza panoramica sullo skyline, posizione centrale sul Bund/Metro, caffè &amp; tè gratis in hall, lavanderia gratuita e robot-delivery.
+        </div>
+      </div>
+
+      <div class="hotel-card" style="border-top:4px solid var(--cobalt);">
+        <div class="fc-head">
+          <div>
+            <span class="mono" style="color:var(--cobalt);">🇺🇸 NEW YORK · 6 NOTTI IN 2</span>
+            <h3 style="font-size:20px; margin-top:4px;">Leo House / Riverside 2★–3★</h3>
+          </div>
+          <div class="fc-price">
+            <strong style="color:var(--cobalt);">~1.480 €</strong>
+            <small>6 notti (1.238 € erano 5!)</small>
+          </div>
+        </div>
+        <div class="hotel-photos">
+          <div class="hotel-shot" style="flex:0 0 94%;" onclick="openLightbox('images/hotel-nyc-booking.jpg', 'Screenshot Booking.com New York: 1.227 € – 1.612 € per 5 notti (88% sold-out)')">
+            <img src="images/hotel-nyc-booking.jpg" alt="Hotel New York Booking" />
+            <span>Booking reale: 1.227–1.612 € (5 notti)</span>
+          </div>
+        </div>
+        <div class="note-box note-bad">
+          <strong>La realtà di Manhattan:</strong> quasi il <strong>triplo del prezzo</strong> per un 2★/3★ basico con letto alla francese piccolo. Un 4★ simile a quelli di Shanghai supera i <strong>2.100 €</strong>!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 3: Editorial Multi-Photo Itineraries -->
+  <section id="itinerari" class="sec reveal">
+    <div class="sec-top mono">
+      <span>03 · ITINERARIO FOTOGRAFICO</span>
+      <span>SCORRI LE FOTO DI OGNI GIORNO →</span>
+    </div>
+    <h2 class="sec-title">Itinerario<br />in chiaro.</h2>
+    <p class="sec-desc">Ogni giornata include una gallery scorrevole con fotografie reali prese dal web e i costi precisi delle attrazioni. Tocca qualsiasi foto per ingrandirla.</p>
+
+    <div class="city-toggle">
+      <button class="city-btn active-sh" id="btn-sh" onclick="switchCity('sh')">🇨🇳 Shanghai (5 Giorni)</button>
+      <button class="city-btn" id="btn-ny" onclick="switchCity('ny')">🇺🇸 New York (6 Giorni)</button>
+    </div>
+
+    <!-- SHANGHAI ITINERARY -->
+    <div id="view-sh" class="itin-view active">
+      <div class="day-cards">
+
+        <!-- SH DAY 1 -->
+        <article class="ed-day theme-coral">
+          <div class="bg-num">01</div>
+          <div class="ed-day-head">
+            <span class="mono">GIORNO 01 · LUN 11 OTT</span>
+            <h3>Maglev 431 km/h, Nanjing Road &amp; Il Bund al Tramonto</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 3 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('images/shanghai-bund.jpg', 'The Bund e lo skyline futuristico di Pudong al tramonto')">
+              <img src="images/shanghai-bund.jpg" alt="Shanghai Bund" loading="lazy" />
+              <span class="reel-cap">The Bund &amp; Pudong</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg/1280px-A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg', 'Treno a levitazione magnetica Maglev da Pudong')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg/1280px-A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-bund.jpg'" alt="Shanghai Maglev" loading="lazy" />
+              <span class="reel-cap">Maglev 431 km/h</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2024-Apr_Shanghai_East_Nanjing_Road_at_night_06.jpg/1280px-2024-Apr_Shanghai_East_Nanjing_Road_at_night_06.jpg', 'East Nanjing Road illuminata di sera')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2024-Apr_Shanghai_East_Nanjing_Road_at_night_06.jpg/1280px-2024-Apr_Shanghai_East_Nanjing_Road_at_night_06.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-bund.jpg'" alt="Nanjing Road Night" loading="lazy" />
+              <span class="reel-cap">East Nanjing Road</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Arrivo alle 06:00 a Pudong: trasferimento futuristico col treno Maglev, check-in/deposito bagagli in hotel 4★, passeggiata tra le insegne di Nanjing Road e primo tramonto romantico sul Bund con crociera sul fiume Huangpu.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🚄 Maglev A/R · 10 €</span>
+            <span class="cost-pill">🚢 Crociera Huangpu · 18 €</span>
+            <span class="cost-pill">🌃 Bund &amp; Nanjing Rd · Gratis</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNO 1</span>
+            <strong>56 € IN 2 (28 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- SH DAY 2 -->
+        <article class="ed-day theme-pine">
+          <div class="bg-num">02</div>
+          <div class="ed-day-head">
+            <span class="mono">GIORNO 02 · MAR 12 OTT</span>
+            <h3>Giardino Yu, Città Vecchia &amp; Shanghai Tower (118° Piano)</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 2 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('images/shanghai-yugarden.jpg', 'Giardino Yu (Yuyuan) illuminato dalle lanterne rosse')">
+              <img src="images/shanghai-yugarden.jpg" alt="Yu Garden Shanghai" loading="lazy" />
+              <span class="reel-cap">Giardino Yu</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pudong_Shanghai_November_2017_panorama.jpg/1280px-Pudong_Shanghai_November_2017_panorama.jpg', 'Skyline Lujiazui e Shanghai Tower (632 m)')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pudong_Shanghai_November_2017_panorama.jpg/1280px-Pudong_Shanghai_November_2017_panorama.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-bund.jpg'" alt="Shanghai Tower Pudong" loading="lazy" />
+              <span class="reel-cap">Shanghai Tower &amp; Lujiazui</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Mattina tra i padiglioni Ming del Giardino Yu e degustazione di <em>Xiao Long Bao</em> fumanti. Nel pomeriggio si sale al 118° piano della Shanghai Tower (632 m, secondo grattacielo più alto del mondo) per un tramonto indimenticabile.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🏮 Giardino Yu · 5 €</span>
+            <span class="cost-pill">🏙️ Shanghai Tower · 24 €</span>
+            <span class="cost-pill">🥟 Bazar Yuyuan · Gratis</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNO 2</span>
+            <strong>58 € IN 2 (29 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- SH DAY 3 -->
+        <article class="ed-day theme-cream">
+          <div class="bg-num">03</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:var(--muted);">GIORNO 03 · MER 13 OTT</span>
+            <h3>Concessione Francese, Tianzifang, Xintiandi &amp; Tempio Jing'an</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 3 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('images/shanghai-concession.jpg', 'Wukang Road nella Concessione Francese in autunno')">
+              <img src="images/shanghai-concession.jpg" alt="Wukang Road Concessione Francese" loading="lazy" />
+              <span class="reel-cap">Wukang Road (French Conc.)</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tianzifang%2C_Shanghai.jpg/1280px-Tianzifang%2C_Shanghai.jpg', 'Vicoli artistici e boutique di Tianzifang')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tianzifang%2C_Shanghai.jpg/1280px-Tianzifang%2C_Shanghai.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-concession.jpg'" alt="Tianzifang Shanghai" loading="lazy" />
+              <span class="reel-cap">Tianzifang</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jing%27an_Temple_Shanghai_11.jpg/1280px-Jing%27an_Temple_Shanghai_11.jpg', 'Tempio di Jing\'an con tetti dorati tra i grattacieli')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jing%27an_Temple_Shanghai_11.jpg/1280px-Jing%27an_Temple_Shanghai_11.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-yugarden.jpg'" alt="Jing'an Temple" loading="lazy" />
+              <span class="reel-cap">Tempio di Jing'an</span>
+            </div>
+          </div>
+          <p class="ed-day-text">La giornata più romantica: platani dorati e caffè parigini su Wukang Road, vicoli creativi di Tianzifang, il contrasto pazzesco del Tempio dorato di Jing'an in mezzo ai grattacieli e cena chic a Xintiandi.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🍂 Wukang Rd &amp; Tianzifang · Gratis</span>
+            <span class="cost-pill">🛕 Tempio Jing'an · 7 €</span>
+            <span class="cost-pill">🍸 Xintiandi · Gratis</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNO 3</span>
+            <strong>14 € IN 2 (7 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- SH DAY 4 -->
+        <article class="ed-day theme-charcoal">
+          <div class="bg-num">04</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:#a1a1aa;">GIORNO 04 · GIO 14 OTT</span>
+            <h3>Zhujiajiao ("Venezia d'Oriente") &amp; Buddha di Giada</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 2 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('images/shanghai-watertown.jpg', 'Borgo sull\'acqua di Zhujiajiao con ponti in pietra e barche')">
+              <img src="images/shanghai-watertown.jpg" alt="Zhujiajiao Water Town" loading="lazy" />
+              <span class="reel-cap">Zhujiajiao Water Town</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/China-Schanghai-Jade_Buddha-Temple-5176573.jpg/1280px-China-Schanghai-Jade_Buddha-Temple-5176573.jpg', 'Tempio del Buddha di Giada a Shanghai')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/China-Schanghai-Jade_Buddha-Temple-5176573.jpg/1280px-China-Schanghai-Jade_Buddha-Temple-5176573.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-yugarden.jpg'" alt="Jade Buddha Temple" loading="lazy" />
+              <span class="reel-cap">Tempio Buddha di Giada</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Gita facilissima in metro (Linea 17) al borgo millenario di Zhujiajiao: giro in barca di legno sotto ponti ad arco, tè sul canale e rientro nel pomeriggio per il Tempio del Buddha di Giada e la Starbucks Reserve Roastery.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🚣 Barca + Giardino Kezhi · 14 €</span>
+            <span class="cost-pill">🛕 Buddha di Giada · 3 €</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNO 4</span>
+            <strong>34 € IN 2 (17 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- SH DAY 5 -->
+        <article class="ed-day theme-surface">
+          <div class="bg-num">05</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:var(--muted);">GIORNO 05 · VEN 15 OTT</span>
+            <h3>Giornata Jolly: Shopping &amp; Arte — oppure Shanghai Disneyland!</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 2 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Enchanted_Storybook_Castle.jpg/1280px-Enchanted_Storybook_Castle.jpg', 'Enchanted Storybook Castle — Shanghai Disneyland')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Enchanted_Storybook_Castle.jpg/1280px-Enchanted_Storybook_Castle.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-bund.jpg'" alt="Shanghai Disneyland Castle" loading="lazy" />
+              <span class="reel-cap">Opzione B: Disneyland</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Chua_Lam%27s_Dim_Sum_at_Xintiandi_Style_I_%2820250610164046%29.jpg/1280px-Chua_Lam%27s_Dim_Sum_at_Xintiandi_Style_I_%2820250610164046%29.jpg', 'Dim Sum & Shopping a Xintiandi Style')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Chua_Lam%27s_Dim_Sum_at_Xintiandi_Style_I_%2820250610164046%29.jpg/1280px-Chua_Lam%27s_Dim_Sum_at_Xintiandi_Style_I_%2820250610164046%29.jpg" referrerpolicy="no-referrer" onerror="this.src='images/shanghai-concession.jpg'" alt="Xintiandi Dim Sum" loading="lazy" />
+              <span class="reel-cap">Dim Sum &amp; Shopping</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Scegliete voi: <strong>Opzione A</strong> tra Museo di Shanghai, West Bund, shopping sfrenato (avete 46 kg inclusi!) e cena d'addio con Hot Pot; oppure <strong>Opzione B</strong> a <strong>Shanghai Disneyland</strong> (con l'area Zootopia esclusiva al mondo!). Sabato volo alle 09:30, a Venezia alle 18:30.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🏛️ Museo di Shanghai · Gratis</span>
+            <span class="cost-pill">🏰 Opz. Disneyland · ~65 €/pax</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>TOTALE 5 GIORNI (OPZ. A)</span>
+            <strong>~170 € IN 2 (85 €/PAX)</strong>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- NEW YORK ITINERARY -->
+    <div id="view-ny" class="itin-view">
+      <div class="day-cards">
+
+        <!-- NY DAY 1-2 -->
+        <article class="ed-day theme-cobalt">
+          <div class="bg-num">01</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:var(--cobalt-soft);">GIORNI 1–2 · DOM 10 – LUN 11 OTT</span>
+            <h3>Times Square, Midtown, 5th Avenue &amp; Osservatorio</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 2 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1_times_square_night_2013.jpg/1280px-1_times_square_night_2013.jpg', 'Times Square illuminata di sera — Manhattan')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1_times_square_night_2013.jpg/1280px-1_times_square_night_2013.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-skyline.jpg'" alt="Times Square Night" loading="lazy" />
+              <span class="reel-cap">Times Square</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Empire_State_Building_during_sunset.jpg/1280px-Empire_State_Building_during_sunset.jpg', 'Empire State Building e Midtown al tramonto')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Empire_State_Building_during_sunset.jpg/1280px-Empire_State_Building_during_sunset.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-skyline.jpg'" alt="Empire State Building Sunset" loading="lazy" />
+              <span class="reel-cap">Empire State &amp; Midtown</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Arrivo a JFK domenica alle 13:00 e primo impatto serale con Times Square. Lunedì dedicato a Grand Central, 5th Avenue, Bryant Park e salita al tramonto al SUMMIT One Vanderbilt o Top of the Rock.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🌆 SUMMIT / Top of the Rock · 48 €</span>
+            <span class="cost-pill">✨ Times Square &amp; 5th Ave · Gratis</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNI 1–2</span>
+            <strong>96 € IN 2 (48 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- NY DAY 3-4 -->
+        <article class="ed-day theme-charcoal">
+          <div class="bg-num">02</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:#a1a1aa;">GIORNI 3–4 · MAR 12 – MER 13 OTT</span>
+            <h3>Statua della Libertà, 9/11 Oculus &amp; Ponte di Brooklyn</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 3 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Liberty_Island_photo_Don_Ramey_Logan.jpg/1280px-Liberty_Island_photo_Don_Ramey_Logan.jpg', 'Statua della Libertà — Liberty Island')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Liberty_Island_photo_Don_Ramey_Logan.jpg/1280px-Liberty_Island_photo_Don_Ramey_Logan.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-skyline.jpg'" alt="Statue of Liberty" loading="lazy" />
+              <span class="reel-cap">Statua della Libertà</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/9_11_Memorial_Pool_and_Museum%2C_and_%27The_Oculus%27_--_New_York_%28NY%29_April_2016_%2826569824202%29.jpg/1280px-9_11_Memorial_Pool_and_Museum%2C_and_%27The_Oculus%27_--_New_York_%28NY%29_April_2016_%2826569824202%29.jpg', '9/11 Memorial Pool e The Oculus — Lower Manhattan')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/9_11_Memorial_Pool_and_Museum%2C_and_%27The_Oculus%27_--_New_York_%28NY%29_April_2016_%2826569824202%29.jpg/1280px-9_11_Memorial_Pool_and_Museum%2C_and_%27The_Oculus%27_--_New_York_%28NY%29_April_2016_%2826569824202%29.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-skyline.jpg'" alt="9/11 Memorial and Oculus" loading="lazy" />
+              <span class="reel-cap">9/11 Memorial &amp; Oculus</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('images/nyc-skyline.jpg', 'Ponte di Brooklyn e skyline di Lower Manhattan al tramonto')">
+              <img src="images/nyc-skyline.jpg" alt="Brooklyn Bridge Manhattan" loading="lazy" />
+              <span class="reel-cap">Brooklyn Bridge &amp; DUMBO</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Traghetto per Liberty &amp; Ellis Island, Wall Street e 9/11 Memorial Museum. Il giorno seguente traversata a piedi del Ponte di Brooklyn fino a DUMBO, poi pomeriggio tra SoHo e Greenwich Village.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🗽 Statua della Libertà · 26 €</span>
+            <span class="cost-pill">🕊️ 9/11 Museum · 34 €</span>
+            <span class="cost-pill">🌉 Brooklyn Bridge · Gratis</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>ATTRAZIONI GIORNI 3–4</span>
+            <strong>120 € IN 2 (60 €/PAX)</strong>
+          </div>
+        </article>
+
+        <!-- NY DAY 5-6 -->
+        <article class="ed-day theme-cream">
+          <div class="bg-num">03</div>
+          <div class="ed-day-head">
+            <span class="mono" style="color:var(--muted);">GIORNI 5–6 · GIO 14 – SAB 16 OTT</span>
+            <h3>Central Park in Autunno, MET Museum &amp; High Line</h3>
+          </div>
+          <span class="swipe-hint">← SCORRI 3 FOTO · TOCCA PER INGRANDIRE →</span>
+          <div class="photo-reel">
+            <div class="reel-item" onclick="openLightbox('images/nyc-centralpark.jpg', 'Central Park e Bow Bridge nei colori di ottobre')">
+              <img src="images/nyc-centralpark.jpg" alt="Central Park Autumn" loading="lazy" />
+              <span class="reel-cap">Central Park</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Details_of_the_exterior_of_Metropolitan_Museum_of_Art.jpg/1280px-Details_of_the_exterior_of_Metropolitan_Museum_of_Art.jpg', 'Metropolitan Museum of Art (MET) sulla Fifth Avenue')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Details_of_the_exterior_of_Metropolitan_Museum_of_Art.jpg/1280px-Details_of_the_exterior_of_Metropolitan_Museum_of_Art.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-centralpark.jpg'" alt="MET Museum" loading="lazy" />
+              <span class="reel-cap">MET Museum</span>
+            </div>
+            <div class="reel-item" onclick="openLightbox('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/High_Line%2C_New_York_2012_39.jpg/1280px-High_Line%2C_New_York_2012_39.jpg', 'High Line Park sopraelevato a Chelsea')">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/High_Line%2C_New_York_2012_39.jpg/1280px-High_Line%2C_New_York_2012_39.jpg" referrerpolicy="no-referrer" onerror="this.src='images/nyc-centralpark.jpg'" alt="High Line New York" loading="lazy" />
+              <span class="reel-cap">High Line &amp; Chelsea</span>
+            </div>
+          </div>
+          <p class="ed-day-text">Passeggiata tra i primi colori autunnali di Central Park, visita al MET Museum, poi High Line, Little Island e Chelsea Market. Sabato volo notturno alle 22:40 con arrivo a Venezia domenica pomeriggio alle 15:40.</p>
+          <div class="cost-pills">
+            <span class="cost-pill">🎨 MET / MoMA · 30 €</span>
+            <span class="cost-pill">🌇 Empire State / Edge · 48 €</span>
+            <span class="cost-pill">🎭 Opz. Broadway · ~120 €</span>
+          </div>
+          <div class="ed-day-foot mono">
+            <span>TOTALE 6 GIORNI (NO BROADWAY)</span>
+            <strong>~390 € IN 2 (195 €/PAX)</strong>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature "Remote by design." Editorial City Index + Pros & Cons -->
+  <section id="pro-contro" class="editorial-index reveal">
+    <div class="sec-top mono">
+      <span>04 · VANTAGGI, SVANTAGGI &amp; FATTI PRATICI</span>
+      <span>ANALISI IMPARZIALE</span>
+    </div>
+
+    <div class="giant-coral">Scegli<br />la meta.</div>
+
+    <div class="city-row">
+      <span class="city-word">Shang</span>
+      <span class="inline-thumb" onclick="openLightbox('images/shanghai-bund.jpg', 'Shanghai, Cina')">
+        <img src="images/shanghai-bund.jpg" alt="Shanghai" />
+      </span>
+      <span class="city-word">hai</span>
+      <span class="city-meta">SHANGHAI,<br />CINA · 20–23°C</span>
+    </div>
+
+    <div class="city-row">
+      <span class="city-word">New</span>
+      <span class="inline-thumb" onclick="openLightbox('images/nyc-skyline.jpg', 'New York, USA')">
+        <img src="images/nyc-skyline.jpg" alt="New York" />
+      </span>
+      <span class="city-word">York</span>
+      <span class="city-meta">NEW YORK,<br />USA · 10–18°C</span>
+    </div>
+
+    <div class="procon-stack">
+      <div class="pc-card" style="border-top:4px solid var(--coral);">
+        <span class="mono" style="color:var(--coral);">🇨🇳 SHANGHAI · PRO &amp; CONTRO</span>
+        <ul class="pc-list">
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>Qualità/prezzo imbattibile:</strong> 4★ sul Bund, ristoranti top, 0% mancia.</div></li>
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>46 kg inclusi:</strong> 2 valigie da 23 kg + 2 trolley già nel prezzo del volo.</div></li>
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>Sicura e pulitissima:</strong> metro moderna (~0,50 €) e taxi Didi a 4–7 €.</div></li>
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>Rientro comodo:</strong> arrivate sabato alle 18:30 → domenica libera!</div></li>
+          <li><span class="dot-ico dot-con">!</span><div><strong>Setup tech (15 min prima di partire):</strong> Alipay/WeChat Pay (con carta italiana) + eSIM (~20 €) per usare WhatsApp/Instagram senza VPN.</div></li>
+          <li><span class="dot-ico dot-con">!</span><div><strong>Inglese limitato</strong> fuori dagli hotel (si risolve subito col traduttore su Alipay).</div></li>
+        </ul>
+      </div>
+
+      <div class="pc-card" style="border-top:4px solid var(--cobalt);">
+        <span class="mono" style="color:var(--cobalt);">🇺🇸 NEW YORK · PRO &amp; CONTRO</span>
+        <ul class="pc-list">
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>Iconica e cinematografica:</strong> ogni angolo sembra un film.</div></li>
+          <li><span class="dot-ico dot-pro">✓</span><div><strong>Zero preparazione:</strong> inglese ovunque, carte contactless e Google Maps subito pronti.</div></li>
+          <li><span class="dot-ico dot-con">!</span><div><strong>Costi alle stelle:</strong> 6 notti in 2★/3★ (~1.480 €), pasti con <strong>+8,875% tasse + 18–22% mancia obbligatoria</strong>.</div></li>
+          <li><span class="dot-ico dot-con">!</span><div><strong>Bagaglio extra:</strong> +140–180 € per 1 sola valigia condivisa.</div></li>
+          <li><span class="dot-ico dot-con">!</span><div><strong>Rientro pesante:</strong> volo notturno di 6h55 con arrivo domenica alle 15:40 → lunedì al lavoro KO.</div></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="factors-reel">
+      <div class="factor-tile">
+        <span class="mono" style="color:var(--coral);">CLIMA 10–16 OTT</span>
+        <h4>🌡️ 20–23°C vs 10–18°C</h4>
+        <p>Shanghai mite e asciutta dopo i tifoni. NYC già freschina la sera.</p>
+      </div>
+      <div class="factor-tile">
+        <span class="mono" style="color:var(--coral);">MUOVERSI</span>
+        <h4>🚇 0,50 € vs 2,90 $</h4>
+        <p>Metro Shanghai immacolata + Didi 5 €. Metro NYC storica ma caotica.</p>
+      </div>
+      <div class="factor-tile">
+        <span class="mono" style="color:var(--coral);">VISTI</span>
+        <h4>🛂 0 € vs ESTA</h4>
+        <p>Cina esente visto 30 gg (0 €). USA richiede ESTA (~20–38 €/pax).</p>
+      </div>
+      <div class="factor-tile">
+        <span class="mono" style="color:var(--coral);">CIBO</span>
+        <h4>🍜 0% vs +20% Mancia</h4>
+        <p>A Shanghai cenate benissimo in 2 con 25–35 €. A NYC facilmente 80–110 €.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 5: Mobile-First Interactive Budget Summary -->
+  <section id="budget" class="sec reveal">
+    <div class="sec-top mono">
+      <span>05 · RIEPILOGO FINALE (10–16 OTT)</span>
+      <span>NUMERI REALI</span>
+    </div>
+    <h2 class="sec-title">Il conto finale.</h2>
+    <p class="sec-desc">Confronta subito il totale per due persone o a testa, e simula anche l'aggiunta della seconda valigia su New York.</p>
+
+    <div class="budget-toggles">
+      <div class="seg">
+        <button class="active" id="mode-pair" onclick="setMode('pair')">👫 Totale in 2</button>
+        <button id="mode-single" onclick="setMode('single')">👤 A Testa</button>
+      </div>
+      <div class="seg">
+        <button class="active" id="bag-1" onclick="setBag(1)">🧳 NYC: 1 Valigia (+140 €)</button>
+        <button id="bag-2" onclick="setBag(2)">🧳🧳 NYC: 2 Valigie (+280 €)</button>
+      </div>
+    </div>
+
+    <div class="budget-rows" id="budget-rows"></div>
+
+    <div class="bars-card">
+      <div class="bar-item">
+        <div class="bar-head">
+          <span>🇨🇳 Shanghai (4★ + 2 Valigie)</span>
+          <span id="tot-sh-lbl" style="color:var(--coral);">2.401 €</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fg sh" id="bar-sh"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-head">
+          <span>🇺🇸 New York (2★/3★ + 6 Notti)</span>
+          <span id="tot-ny-lbl" style="color:var(--cobalt-soft);">4.152 €</span>
+        </div>
+        <div class="bar-bg"><div class="bar-fg ny" id="bar-ny"></div></div>
+      </div>
+    </div>
+
+    <div class="verdict-box">
+      <span class="mono" style="opacity:0.85;">🏆 VERDETTO FINALE</span>
+      <h3>Risparmiate <span id="save-lbl">~1.751 € in 2</span> — viaggiando molto meglio.</h3>
+      <p>
+        New York è un sogno meraviglioso e meriterà il suo viaggio dedicato. Ma per la settimana del <strong>10–16 ottobre</strong>, <strong>Shanghai vince su ogni dato concreto</strong>: hotel 4★ sul Bund, 46 kg di bagaglio inclusi, clima migliore e rientro sabato sera.
+      </p>
+      <div class="bonus-grid">
+        <div class="bonus-item"><strong>🍸 Lusso &amp; Disneyland</strong><br />Con una frazione del risparmio aggiungete rooftop sul Bund, cena stellata e Shanghai Disneyland.</div>
+        <div class="bonus-item"><strong>🛍️ Shopping Libero</strong><br />23 kg + trolley a testa già inclusi: zero stress da bilancia al rientro.</div>
+        <div class="bonus-item"><strong>✈️ Fondo Prossimo Viaggio</strong><br />Vi avanzano comunque oltre 1.200 € per il vostro prossimo viaggio insieme!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Shopify-Style Footer -->
+  <footer class="footer">
+    <div class="footer-meta mono">
+      <span><strong>SHANGHAI</strong> <span style="color:var(--muted);">VS NEW YORK</span></span>
+      <span style="color:var(--muted);">2027</span>
+    </div>
+    <h2>Pronti a prenotare il 10–16 ottobre?</h2>
+    <a href="#" class="footer-pill">
+      <span>Torna in cima ↑</span>
+      <span class="muted">10–16 Ott · VCE</span>
+    </a>
+  </footer>
+
+  <!-- Persistent Scroll-Reactive Two-Tone Capsule -->
+  <div class="floating-capsule" id="capsule" aria-hidden="true"></div>
+
+  <!-- Full-Screen Mobile Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lb-img" src="" alt="Anteprima" />
+    <div class="lightbox-cap" id="lb-cap"></div>
+  </div>
+
+  <script>
+    // Generate radial tick marks for the Shopify-style SVG dial
+    (function buildDialTicks() {
+      const g = document.getElementById('dial-ticks');
+      const cx = 170, cy = 195, rIn = 128, rOut = 138;
+      for (let deg = 180; deg <= 360; deg += 5) {
+        const rad = (deg * Math.PI) / 180;
+        const x1 = cx + rIn * Math.cos(rad);
+        const y1 = cy + rIn * Math.sin(rad);
+        const x2 = cx + rOut * Math.cos(rad);
+        const y2 = cy + rOut * Math.sin(rad);
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', x1.toFixed(1));
+        line.setAttribute('y1', y1.toFixed(1));
+        line.setAttribute('x2', x2.toFixed(1));
+        line.setAttribute('y2', y2.toFixed(1));
+        g.appendChild(line);
+      }
+    })();
+
+    // Scroll-reactive dial hand + floating capsule rotation & color shift
+    const capsule = document.getElementById('capsule');
+    const dialHand = document.getElementById('dial-hand');
+    const capsulePalettes = [
+      'linear-gradient(90deg, #fe432a 50%, #000000 50%)',
+      'linear-gradient(90deg, #143326 50%, #22c55e 50%)',
+      'linear-gradient(90deg, #001bb8 50%, #93c5fd 50%)',
+      'linear-gradient(90deg, #fe432a 50%, #ffaac7 50%)'
+    ];
+    window.addEventListener('scroll', () => {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight || 1;
+      const pct = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      const angle = (pct * 540).toFixed(1);
+      capsule.style.transform = `rotate(${angle}deg)`;
+      const idx = Math.min(capsulePalettes.length - 1, Math.floor(pct * capsulePalettes.length));
+      capsule.style.background = capsulePalettes[idx];
+
+      // Sweep dial hand between -65deg and +65deg
+      const handDeg = -65 + pct * 130;
+      if (dialHand) dialHand.style.transform = `rotate(${handDeg.toFixed(1)}deg)`;
+    }, { passive: true });
+
+    // Flight Windows Data
+    const windows = {
+      oct10: {
+        sh: {
+          airline: 'Austrian Airlines (B777)',
+          price: '628 €',
+          sub: '1.256 € in 2 · 23 kg inclusi',
+          out: 'Dom 10 Ott · 10:55 VCE → VIE (1h15) → 06:00+1 PVG',
+          outSub: 'Notturno · Arrivo Lun 11 Ott ore 06:00 · 5 notti hotel',
+          ret: 'Sab 16 Ott · 09:30 PVG → VIE (1h30) → 18:30 VCE',
+          retSub: 'Arrivo sabato sera → tutta domenica libera!',
+          noteClass: 'note-good',
+          note: '<strong>Scelta migliore:</strong> partenza comoda alle 10:55, scali brevi a Vienna, 2×23 kg inclusi e clima perfetto post-Golden Week.'
+        },
+        ny: {
+          airline: 'British Airways (B777)',
+          price: '581 € + bag.',
+          sub: '1.302 € in 2 (con 1 valigia)',
+          out: 'Dom 10 Ott · 07:35 VCE → LHR (1h10) → 13:00 JFK',
+          outSub: 'Levataccia · Scalo stretto a Heathrow · 6 notti hotel',
+          ret: 'Sab 16 Ott · 22:40 JFK → LHR (1h50) → 15:40+1 VCE',
+          retSub: 'Notturno corto (6h55) · Arrivo domenica pomeriggio',
+          noteClass: 'note-warn',
+          note: '<strong>Attenzione:</strong> 1h10 a Heathrow è tirato, pagate 1 notte in più a Manhattan e lunedì mattina sarete stanchi.'
+        }
+      },
+      sep26: {
+        sh: {
+          airline: 'Austrian Airlines (B777)',
+          price: '598 €',
+          sub: '1.196 € in 2 (-60 €)',
+          out: 'Dom 26 Set · 10:55 VCE → VIE (1h15) → 06:00+1 PVG',
+          outSub: 'Arrivo Lun 27 Set ore 06:00 · 5 notti hotel',
+          ret: 'Sab 2 Ott · 09:30 PVG → VIE (1h30) → 18:30 VCE',
+          retSub: 'Ottimi orari · 2×23 kg inclusi',
+          noteClass: 'note-warn',
+          note: '<strong>Nota Golden Week:</strong> costa 60 € in meno in 2, ma il <strong>1° ottobre</strong> è Festa Nazionale cinese (molta folla l\'ultimo giorno).'
+        },
+        ny: {
+          airline: 'TAP Air Portugal (A330neo)',
+          price: '~580 € + bag.',
+          sub: 'Stiva: 139,50 € (69,75 € × 2)',
+          out: 'Dom 26 Set · 11:40 VCE → LIS (3h05) → 20:05 JFK',
+          outSub: 'Arrivo tardi la sera → primo giorno perso!',
+          ret: 'Sab 2 Ott · 22:05 JFK → LIS (3h55) → 18:15+1 VCE',
+          retSub: 'Scali lunghi a Lisbona · Gambe 71 cm in Europa',
+          noteClass: 'note-bad',
+          note: '<strong>Sconsigliata:</strong> scali di 3–4 ore, arrivo a notte fonda a NY e 140 € extra per un solo bagaglio.'
+        }
+      },
+      sep12: {
+        sh: {
+          airline: 'Austrian Airlines (B777)',
+          price: '~610 €',
+          sub: '23 kg inclusi',
+          out: 'Dom 12 Set · 10:55 VCE → VIE (1h15) → 06:00+1 PVG',
+          outSub: 'Metà settembre ancora caldo/umido (25–28°C)',
+          ret: 'Sab 18 Set · 09:30 PVG → VIE (17h15!) → Dom 10:15 VCE',
+          retSub: 'Scalo notturno di 17 ore e 15 minuti a Vienna!',
+          noteClass: 'note-bad',
+          note: '<strong>Da scartare:</strong> lo scalo di 17h15 a Vienna al ritorno rovina il rientro e il meteo è peggiore di ottobre.'
+        },
+        ny: {
+          airline: 'British Airways (B777)',
+          price: '~580 € + bag.',
+          sub: 'Stiva: +150–180 €',
+          out: 'Dom 12 Set · 07:35 VCE → LHR (2h) → 13:55 EWR',
+          outSub: 'Arrivo a Newark (NJ) · Scalo più tranquillo',
+          ret: 'Sab 18 Set · 17:50 EWR → LHR (1h25) → 10:30+1 VCE',
+          retSub: 'Partenza anticipata sabato alle 17:50',
+          noteClass: 'note-warn',
+          note: '<strong>Settembre caro a NYC:</strong> tra Fashion Week e Assemblea ONU gli hotel a Manhattan toccano i prezzi massimi dell\'anno.'
+        }
+      }
+    };
+
+    function renderFlights(key) {
+      const w = windows[key];
+      document.getElementById('flight-comparison').innerHTML = `
+        <div class="flight-card sh" style="animation:fadeIn 0.3s ease;">
+          <div class="fc-head">
+            <div>
+              <span class="mono" style="color:var(--coral);">🇨🇳 SHANGHAI (PVG)</span>
+              <h3 style="font-size:18px; margin-top:4px;">${w.sh.airline}</h3>
+            </div>
+            <div class="fc-price">
+              <strong style="color:var(--coral);">${w.sh.price}</strong>
+              <small>${w.sh.sub}</small>
+            </div>
+          </div>
+          <div class="leg-box">
+            <div class="mono" style="color:var(--muted);">ANDATA</div>
+            <div class="route">${w.sh.out}</div>
+            <div class="sub">${w.sh.outSub}</div>
+          </div>
+          <div class="leg-box">
+            <div class="mono" style="color:var(--muted);">RITORNO</div>
+            <div class="route">${w.sh.ret}</div>
+            <div class="sub">${w.sh.retSub}</div>
+          </div>
+          <div class="note-box ${w.sh.noteClass}">${w.sh.note}</div>
+        </div>
+
+        <div class="flight-card ny" style="animation:fadeIn 0.3s ease;">
+          <div class="fc-head">
+            <div>
+              <span class="mono" style="color:var(--cobalt);">🇺🇸 NEW YORK (JFK/EWR)</span>
+              <h3 style="font-size:18px; margin-top:4px;">${w.ny.airline}</h3>
+            </div>
+            <div class="fc-price">
+              <strong style="color:var(--cobalt);">${w.ny.price}</strong>
+              <small>${w.ny.sub}</small>
+            </div>
+          </div>
+          <div class="leg-box">
+            <div class="mono" style="color:var(--muted);">ANDATA</div>
+            <div class="route">${w.ny.out}</div>
+            <div class="sub">${w.ny.outSub}</div>
+          </div>
+          <div class="leg-box">
+            <div class="mono" style="color:var(--muted);">RITORNO</div>
+            <div class="route">${w.ny.ret}</div>
+            <div class="sub">${w.ny.retSub}</div>
+          </div>
+          <div class="note-box ${w.ny.noteClass}">${w.ny.note}</div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('.date-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.date-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderFlights(btn.dataset.window);
+      });
+    });
+
+    // City Itinerary Switch
+    function switchCity(city) {
+      document.getElementById('view-sh').classList.toggle('active', city === 'sh');
+      document.getElementById('view-ny').classList.toggle('active', city === 'ny');
+      document.getElementById('btn-sh').className = 'city-btn' + (city === 'sh' ? ' active-sh' : '');
+      document.getElementById('btn-ny').className = 'city-btn' + (city === 'ny' ? ' active-ny' : '');
+    }
+
+    // Budget Calculator
+    let mode = 'pair';
+    let nyBagCount = 1;
+    const items = [
+      { name: '✈️ Voli A/R da Venezia', sub: 'Austrian 628 €/pax vs British Airways 581 €/pax', sh: 1256, ny: 1162 },
+      { name: '🧳 Bagaglio da Stiva (23 kg)', sub: 'Shanghai: 2 inclusi! · NYC: extra a pagamento', sh: 0, ny: 140, isBag: true },
+      { name: '🏨 Hotel Centrale', sub: 'Shanghai 5 notti 4★ Bund vs NYC 6 notti 2★/3★ Manhattan', sh: 550, ny: 1480 },
+      { name: '🛂 Visti / ESTA + eSIM', sub: 'Cina Visto 0 € + 2 eSIM vs 2 ESTA + 2 eSIM', sh: 40, ny: 70 },
+      { name: '🚇 Trasporti & Aeroporto', sub: 'Maglev + Metro/Didi vs AirTrain/Taxi + OMNY', sh: 65, ny: 190 },
+      { name: '🎟️ Attrazioni & Esperienze', sub: 'Itinerario completo (senza Disneyland / Broadway)', sh: 170, ny: 390 },
+      { name: '🍜 Cibo, Caffè & Drink', sub: 'Shanghai ~64 €/gg (0% mancia) vs NYC ~120 €/gg (+tasse e 20% mancia)', sh: 320, ny: 720 }
+    ];
+
+    const euro = n => Math.round(n).toLocaleString('it-IT') + ' €';
+
+    function renderBudget() {
+      const div = mode === 'single' ? 2 : 1;
+      let tSh = 0, tNy = 0;
+      document.getElementById('budget-rows').innerHTML = items.map(it => {
+        const vSh = it.sh / div;
+        const vNy = (it.isBag ? nyBagCount * 140 : it.ny) / div;
+        tSh += vSh; tNy += vNy;
+        return `
+          <div class="b-row">
+            <div class="b-row-top"><span class="b-row-name">${it.name}</span></div>
+            <div class="b-row-sub">${it.sub}</div>
+            <div class="b-row-vals">
+              <div class="val-pill val-sh"><span>🇨🇳 SH</span><span>${euro(vSh)}</span></div>
+              <div class="val-pill val-ny"><span>🇺🇸 NY</span><span>${euro(vNy)}</span></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('tot-sh-lbl').textContent = euro(tSh);
+      document.getElementById('tot-ny-lbl').textContent = euro(tNy);
+      document.getElementById('save-lbl').textContent = '~' + euro(tNy - tSh) + (mode === 'pair' ? ' in 2' : ' a testa');
+
+      const max = Math.max(tSh, tNy);
+      requestAnimationFrame(() => {
+        document.getElementById('bar-sh').style.width = ((tSh / max) * 100).toFixed(1) + '%';
+        document.getElementById('bar-ny').style.width = ((tNy / max) * 100).toFixed(1) + '%';
+      });
+    }
+
+    function setMode(m) {
+      mode = m;
+      document.getElementById('mode-pair').classList.toggle('active', m === 'pair');
+      document.getElementById('mode-single').classList.toggle('active', m === 'single');
+      renderBudget();
+    }
+    function setBag(n) {
+      nyBagCount = n;
+      document.getElementById('bag-1').classList.toggle('active', n === 1);
+      document.getElementById('bag-2').classList.toggle('active', n === 2);
+      renderBudget();
+    }
+
+    // Lightbox
+    function openLightbox(src, cap) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb-cap').textContent = cap || '';
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+    // Scroll Reveal
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          if (e.target.id === 'budget') renderBudget();
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Init
+    renderFlights('oct10');
+    renderBudget();
+  </script>
+</body>
+</html>
