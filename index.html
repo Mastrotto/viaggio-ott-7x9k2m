@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="format-detection" content="telephone=no" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Shanghai vs New York — Guida Comparativa 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,14 +38,20 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; background: var(--bg); }
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
     body {
       font-family: var(--sans);
       background: var(--bg);
       color: var(--ink);
       line-height: 1.45;
-      overflow-x: hidden;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
+      touch-action: manipulation;
     }
 
     .mono {
@@ -58,15 +68,15 @@
       position: sticky;
       top: 0;
       z-index: 90;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      padding: max(12px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) 12px max(18px, env(safe-area-inset-left));
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
     }
     .brand {
       display: inline-flex;
@@ -107,8 +117,9 @@
       border: 1px solid var(--hairline);
       border-radius: var(--radius-pill);
       box-shadow: var(--shadow-pill);
-      padding: 5px 6px 5px 12px;
-      max-width: 195px;
+      padding: 6px 7px 6px 14px;
+      max-width: 230px;
+      min-height: 38px;
       overflow: hidden;
       text-decoration: none;
       color: var(--ink);
@@ -120,6 +131,7 @@
       font-size: 12px;
       font-weight: 600;
       letter-spacing: -0.01em;
+      will-change: transform;
       animation: marquee 12s linear infinite;
     }
     .marquee-thumb {
@@ -130,8 +142,8 @@
       background: linear-gradient(135deg, #fe432a, #a855f7, #3b82f6);
     }
     .circle-btn {
-      width: 34px;
-      height: 34px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       border: 1px solid var(--hairline);
       background: #fff;
@@ -141,7 +153,7 @@
       align-items: center;
       justify-content: center;
       text-decoration: none;
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 600;
       flex-shrink: 0;
       transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
@@ -152,9 +164,11 @@
     /* Quick Anchor Bar for Mobile Thumb Navigation */
     .quick-nav {
       display: flex;
-      gap: 6px;
+      gap: 8px;
       overflow-x: auto;
-      padding: 10px 16px;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      padding: 10px max(18px, env(safe-area-inset-right)) 10px max(18px, env(safe-area-inset-left));
       scrollbar-width: none;
       border-bottom: 1px solid var(--hairline);
       background: #fff;
@@ -165,9 +179,12 @@
       text-decoration: none;
       color: var(--ink);
       background: var(--surface);
-      padding: 7px 13px;
+      padding: 10px 15px;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
       border-radius: var(--radius-pill);
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 600;
       letter-spacing: -0.01em;
       transition: all 0.2s ease;
@@ -615,10 +632,11 @@
     .city-btn {
       border: none;
       background: transparent;
-      padding: 10px 18px;
+      padding: 12px 20px;
+      min-height: 44px;
       border-radius: var(--radius-pill);
       font-weight: 600;
-      font-size: 13.5px;
+      font-size: 14px;
       cursor: pointer;
       color: var(--muted);
       transition: all 0.25s ease;
@@ -679,23 +697,26 @@
       display: flex;
       gap: 12px;
       overflow-x: auto;
-      padding: 6px 2px 12px;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      padding: 6px 4px 14px;
       margin: 0 -4px 12px;
       scroll-snap-type: x mandatory;
       scrollbar-width: none;
     }
     .photo-reel::-webkit-scrollbar { display: none; }
     .reel-item {
-      flex: 0 0 82%;
+      flex: 0 0 84%;
       scroll-snap-align: center;
       position: relative;
-      border-radius: 16px;
+      border-radius: 18px;
       overflow: hidden;
       aspect-ratio: 16 / 10;
       background: rgba(0, 0, 0, 0.15);
       box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
       cursor: zoom-in;
-      transition: transform 0.3s ease;
+      will-change: transform;
+      transition: transform 0.25s ease;
     }
     .reel-item:nth-child(odd) { transform: rotate(-1.1deg); }
     .reel-item:nth-child(even) { transform: rotate(1.1deg); }
@@ -897,9 +918,10 @@
     .seg button {
       border: none;
       background: transparent;
-      padding: 10px 12px;
+      padding: 12px 12px;
+      min-height: 44px;
       border-radius: var(--radius-pill);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--muted);
       cursor: pointer;
@@ -1008,7 +1030,7 @@
     .footer {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 36px 16px 90px;
+      padding: 36px max(18px, env(safe-area-inset-right)) calc(84px + env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
       border-top: 1px solid var(--hairline);
     }
     .footer-meta {
@@ -1044,36 +1066,56 @@
        ========================================= */
     .floating-capsule {
       position: fixed;
-      right: 16px;
-      bottom: 18px;
+      right: max(18px, env(safe-area-inset-right));
+      bottom: calc(18px + env(safe-area-inset-bottom));
       z-index: 80;
-      width: 44px;
-      height: 24px;
+      width: 46px;
+      height: 25px;
       border-radius: 999px;
       background: linear-gradient(90deg, var(--coral) 50%, var(--ink) 50%);
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 2px 4px rgba(255, 255, 255, 0.35);
       pointer-events: none;
+      will-change: transform;
       transition: background 0.4s ease;
     }
 
-    /* Lightbox */
+    /* Lightbox (iOS Dynamic Island safe) */
     .lightbox {
       position: fixed;
       inset: 0;
       z-index: 200;
-      background: rgba(0, 0, 0, 0.92);
+      background: rgba(0, 0, 0, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       display: none;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 18px;
-      gap: 12px;
+      padding: max(56px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
+      gap: 14px;
     }
     .lightbox.open { display: flex; animation: fadeIn 0.2s ease; }
+    .lightbox-close {
+      position: absolute;
+      top: max(16px, env(safe-area-inset-top));
+      right: max(16px, env(safe-area-inset-right));
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
     .lightbox img {
       max-width: 96vw;
-      max-height: 80vh;
-      border-radius: 14px;
+      max-height: 76dvh;
+      border-radius: 16px;
       object-fit: contain;
     }
     .lightbox-cap {
@@ -1779,6 +1821,7 @@
 
   <!-- Full-Screen Mobile Lightbox -->
   <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Chiudi anteprima" onclick="closeLightbox()">✕</button>
     <img id="lb-img" src="" alt="Anteprima" />
     <div class="lightbox-cap" id="lb-cap"></div>
   </div>
@@ -2028,14 +2071,16 @@
       renderBudget();
     }
 
-    // Lightbox
+    // Lightbox with iOS scroll lock
     function openLightbox(src, cap) {
       document.getElementById('lb-img').src = src;
       document.getElementById('lb-cap').textContent = cap || '';
       document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
     }
     function closeLightbox() {
       document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
     }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
